@@ -64,7 +64,7 @@ const lb=d.querySelector('.lb');
 if(lb&&items.length){const li=lb.querySelector('img'),lp=lb.querySelector('p');let cur=0,last;
   const vis=()=>items.filter(b=>!b.hidden);
   const open=b=>{last=d.activeElement;const v=vis();cur=v.indexOf(b);draw();lb.hidden=false;d.body.style.overflow='hidden';lb.querySelector('.x').focus()};
-  const draw=()=>{const b=vis()[cur];li.src=b.dataset.full;li.alt=b.querySelector('img').alt;lp.textContent=b.querySelector('img').alt};
+  const draw=()=>{const b=vis()[cur];li.src=b.dataset.full;li.alt=b.querySelector('img').alt;if(lp)lp.textContent=b.querySelector('img').alt};
   const close=()=>{lb.hidden=true;d.body.style.overflow='';last&&last.focus()};
   const step=n=>{const v=vis();cur=(cur+n+v.length)%v.length;draw()};
   items.forEach(b=>b.addEventListener('click',()=>open(b)));
