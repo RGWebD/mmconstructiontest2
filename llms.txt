@@ -1,0 +1,26 @@
+# M & M Construction Experts LLC
+
+> Concrete contractor based in Middleburg, Florida, specializing in residential and commercial concrete: driveways, sidewalks, patios and curbs. Serving Middleburg, Orange Park and Jacksonville, FL.
+
+- Phone: (904) 738-9246
+- Email: mmconstructionllc0@gmail.com
+- Hours: Open 24 hours, 7 days a week
+- Service area: Middleburg, Orange Park and Jacksonville, Florida
+- Facebook: https://www.facebook.com/profile.php?id=100090325497768
+
+## Services
+- [Concrete driveways](https://rgwebd.github.io/mmconstructiontest2/services/driveways.html): New driveways, replacements and concrete ribbons that take the daily load.
+- [Concrete sidewalks](https://rgwebd.github.io/mmconstructiontest2/services/sidewalks.html): Front walks, side paths and connecting walkways, edged clean and straight.
+- [Concrete patios](https://rgwebd.github.io/mmconstructiontest2/services/patios.html): Backyard patios, pool-side slabs and pads for sheds and equipment.
+- [Concrete curbs](https://rgwebd.github.io/mmconstructiontest2/services/curbs.html): Curb lines, landscape curbing and edges that hold the line.
+- Slabs and pads for sheds, trailers, equipment and pavilions; shop floors; commercial curb work
+
+## Pages
+- [Home](https://rgwebd.github.io/mmconstructiontest2/)
+- [Services](https://rgwebd.github.io/mmconstructiontest2/services/)
+- [Gallery](https://rgwebd.github.io/mmconstructiontest2/gallery.html): photos of driveways, sidewalks, patios, slabs and curbs
+- [About](https://rgwebd.github.io/mmconstructiontest2/about.html)
+- [Contact](https://rgwebd.github.io/mmconstructiontest2/contact.html): phone, email, mix calculator and job ticket
+
+## Customer feedback
+- Tray Anthony (Facebook recommendation): "I hired M & M Construction Experts to pour my backyard patio and walkway. From the initial estimate to project completion, their communication was top-notch. They explained each step clearly, arrived on time, and left the site clean every day. The finish is beautifully smooth—we get compliments all the time. Highly recommended!"
